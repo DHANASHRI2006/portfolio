@@ -52,7 +52,7 @@ window.addEventListener('scroll', () => {
 // Typing Animation
 const typingText = document.querySelector('.typing-text');
 
-const words = ['Web Developer', 'Frontend Developer', 'UI/UX Designer', 'Freelancer'];
+const words = ['Web Developer', 'UI/UX Designer'];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
