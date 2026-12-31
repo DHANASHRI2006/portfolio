@@ -389,7 +389,8 @@ function viewCertificate(certificateType) {
         'webwizard': 'WEB WIZARD.jpg',
         'hackathon': 'HACKATHON.jpg',
         'paper': 'BEST PAPER AWARD.jpg',
-        'antique': 'ANTIQUE ANALYSIS.jpg'
+        'antique': 'ANTIQUE ANALYSIS.jpg',
+        'visionnet': 'VISIONNET.pdf'
     };
     
     const certificateUrl = certificateUrls[certificateType];
